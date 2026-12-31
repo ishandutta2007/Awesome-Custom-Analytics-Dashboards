@@ -26,7 +26,7 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 
 
-## Table of Contents
+## 📋 Table of Contents
 
 - [SaaS/Hosted Platforms](#saashosted-platforms)
 
@@ -38,11 +38,11 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 
 
-## Sector Overview & Market Dynamics
+## 📊 Sector Overview & Market Dynamics
 
 The global business intelligence and custom analytics dashboard market is valued at over **$35B+ annually** and continues to grow rapidly as organizations adopt self-service BI and embedded analytics. The sector is **moderately fragmented**: hyperscale cloud ecosystems (Microsoft Power BI, Google Looker, Salesforce Tableau) capture broad enterprise budgets, while specialized cloud-native platforms (Sigma, Grafana, Mode) and open-source frameworks thrive in developer-first, operational, and embedded use cases.
 
-## SaaS/Hosted Platforms
+## ☁️ SaaS/Hosted Platforms
 
 | Product | Description | Pricing | Free Tier Limit | Company Size (Revenue / Valuation) |
 | :--- | :--- | :--- | :--- | :--- |
@@ -59,7 +59,7 @@ The global business intelligence and custom analytics dashboard market is valued
 
 
 
-## Open-Source GitHub Projects
+## 🛠️ Open-Source GitHub Projects
 
 - **[Grafana (OSS)](https://github.com/grafana/grafana)** [![GitHub stars](https://img.shields.io/github/stars/grafana/grafana?style=social&color=white)](https://github.com/grafana/grafana/stargazers)  
   Industry-standard open-source visualization and dashboarding platform supporting dozens of time-series, SQL, and cloud data sources with extensible panel plugins.
@@ -139,7 +139,7 @@ The global business intelligence and custom analytics dashboard market is valued
 
 
 
-## How to Contribute
+## 🤝 How to Contribute
 
 
 
@@ -157,7 +157,7 @@ Star the repo if you find it useful!
 
 
 
-## Disclaimer
+## ⚠️ Disclaimer
 
 
 
