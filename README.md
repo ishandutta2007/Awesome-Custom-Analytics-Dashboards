@@ -186,3 +186,9 @@ Star the repo if you find it useful!
 **Made for data analysts, analytics engineers, BI developers, and open-source builders.**  
 
 Let's make custom analytics dashboards more open, interactive, and insightful.
+
+## 💖 Support
+
+Thank you for exploring **Awesome Custom Analytics Dashboards**! If you found this curated list helpful, please consider **starring, forking, and sharing** the repository with your team and the broader data community.
+
+☕ **[Buy me a coffee / Sponsor on GitHub](https://github.com/sponsors/ishandutta2007)**
