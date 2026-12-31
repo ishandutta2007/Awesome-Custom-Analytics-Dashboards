@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/banner.svg" alt="Awesome Custom Analytics Dashboards - Enterprise SaaS BI & Open-Source Visualization Frameworks" width="100%" />
+</p>
+
 # Awesome Custom Analytics Dashboards
 
 ## Best Custom Analytics Dashboards, Self-Service BI & Embedded Visualization Tools
