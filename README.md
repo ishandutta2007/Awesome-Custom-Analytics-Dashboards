@@ -40,6 +40,10 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 
 
+## Sector Overview & Market Dynamics
+
+The global business intelligence and custom analytics dashboard market is valued at over **$35B+ annually** and continues to grow rapidly as organizations adopt self-service BI and embedded analytics. The sector is **moderately fragmented**: hyperscale cloud ecosystems (Microsoft Power BI, Google Looker, Salesforce Tableau) capture broad enterprise budgets, while specialized cloud-native platforms (Sigma, Grafana, Mode) and open-source frameworks thrive in developer-first, operational, and embedded use cases.
+
 ## SaaS/Hosted Platforms
 
 | Product | Description | Pricing | Free Tier Limit | Company Size (Revenue / Valuation) |
