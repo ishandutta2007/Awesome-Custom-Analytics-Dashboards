@@ -67,76 +67,76 @@ The global business intelligence and custom analytics dashboard market is valued
 
 ## 🛠️ Open-Source GitHub Projects
 
-- **[Grafana (OSS)](https://github.com/grafana/grafana)** [![GitHub stars](https://img.shields.io/github/stars/grafana/grafana?style=social&color=white)](https://github.com/grafana/grafana/stargazers)  
+- **[Grafana (OSS)](https://github.com/grafana/grafana)** [![GitHub_Stars](https://img.shields.io/github/stars/grafana/grafana?style=social&color=white)](https://github.com/grafana/grafana/stargazers)  
   Industry-standard open-source visualization and dashboarding platform supporting dozens of time-series, SQL, and cloud data sources with extensible panel plugins.
 
-- **[Apache Superset](https://github.com/apache/superset)** [![GitHub stars](https://img.shields.io/github/stars/apache/superset?style=social&color=white)](https://github.com/apache/superset/stargazers)  
+- **[Apache Superset](https://github.com/apache/superset)** [![GitHub_Stars](https://img.shields.io/github/stars/apache/superset?style=social&color=white)](https://github.com/apache/superset/stargazers)  
   Modern, enterprise-ready open-source business intelligence web application supporting rich interactive dashboards, a visual chart builder, and a multi-database SQL IDE.
 
-- **[Apache ECharts](https://github.com/apache/echarts)** [![GitHub stars](https://img.shields.io/github/stars/apache/echarts?style=social&color=white)](https://github.com/apache/echarts/stargazers)  
+- **[Apache ECharts](https://github.com/apache/echarts)** [![GitHub_Stars](https://img.shields.io/github/stars/apache/echarts?style=social&color=white)](https://github.com/apache/echarts/stargazers)  
   Powerful, enterprise-grade open-source JavaScript visualization library offering highly customizable, interactive charts and canvas/SVG rendering for custom dashboards.
 
-- **[NocoDB](https://github.com/nocodb/nocodb)** [![GitHub stars](https://img.shields.io/github/stars/nocodb/nocodb?style=social&color=white)](https://github.com/nocodb/nocodb/stargazers)  
+- **[NocoDB](https://github.com/nocodb/nocodb)** [![GitHub_Stars](https://img.shields.io/github/stars/nocodb/nocodb?style=social&color=white)](https://github.com/nocodb/nocodb/stargazers)  
   Open-source Airtable alternative that turns any SQL database into a smart spreadsheet and collaborative kanban/gallery operational dashboard.
 
-- **[Metabase (OSS)](https://github.com/metabase/metabase)** [![GitHub stars](https://img.shields.io/github/stars/metabase/metabase?style=social&color=white)](https://github.com/metabase/metabase/stargazers)  
+- **[Metabase (OSS)](https://github.com/metabase/metabase)** [![GitHub_Stars](https://img.shields.io/github/stars/metabase/metabase?style=social&color=white)](https://github.com/metabase/metabase/stargazers)  
   Fast, user-friendly open-source BI and analytics platform allowing anyone to ask questions, build interactive dashboards, and configure Slack/email subscriptions.
 
-- **[Streamlit](https://github.com/streamlit/streamlit)** [![GitHub stars](https://img.shields.io/github/stars/streamlit/streamlit?style=social&color=white)](https://github.com/streamlit/streamlit/stargazers)  
+- **[Streamlit](https://github.com/streamlit/streamlit)** [![GitHub_Stars](https://img.shields.io/github/stars/streamlit/streamlit?style=social&color=white)](https://github.com/streamlit/streamlit/stargazers)  
   Open-source Python library that turns data scripts into shareable, interactive analytics dashboards and internal data tools in minutes.
 
-- **[Redash](https://github.com/getredash/redash)** [![GitHub stars](https://img.shields.io/github/stars/getredash/redash?style=social&color=white)](https://github.com/getredash/redash/stargazers)  
+- **[Redash](https://github.com/getredash/redash)** [![GitHub_Stars](https://img.shields.io/github/stars/getredash/redash?style=social&color=white)](https://github.com/getredash/redash/stargazers)  
   Popular open-source SQL query and visualization tool designed for data teams to write queries, assemble shareable dashboards, and schedule automated refreshes.
 
-- **[Dash (Plotly)](https://github.com/plotly/dash)** [![GitHub stars](https://img.shields.io/github/stars/plotly/dash?style=social&color=white)](https://github.com/plotly/dash/stargazers)  
+- **[Dash (Plotly)](https://github.com/plotly/dash)** [![GitHub_Stars](https://img.shields.io/github/stars/plotly/dash?style=social&color=white)](https://github.com/plotly/dash/stargazers)  
   Leading open-source Python framework for building reactive, analytical web applications and custom interactive data dashboards without writing JavaScript.
 
-- **[Homepage](https://github.com/gethomepage/homepage)** [![GitHub stars](https://img.shields.io/github/stars/gethomepage/homepage?style=social&color=white)](https://github.com/gethomepage/homepage/stargazers)  
+- **[Homepage](https://github.com/gethomepage/homepage)** [![GitHub_Stars](https://img.shields.io/github/stars/gethomepage/homepage?style=social&color=white)](https://github.com/gethomepage/homepage/stargazers)  
   Customizable open-source self-hosted dashboard framework featuring widget integrations, status indicators, and YAML-driven layouts for operational views.
 
-- **[Kibana (Elastic)](https://github.com/elastic/kibana)** [![GitHub stars](https://img.shields.io/github/stars/elastic/kibana?style=social&color=white)](https://github.com/elastic/kibana/stargazers)  
+- **[Kibana (Elastic)](https://github.com/elastic/kibana)** [![GitHub_Stars](https://img.shields.io/github/stars/elastic/kibana?style=social&color=white)](https://github.com/elastic/kibana/stargazers)  
   Open-source visualization and exploration UI for search and log analytics engines enabling custom time-series, geospatial, and markdown dashboards.
 
-- **[DataEase](https://github.com/dataease/dataease)** [![GitHub stars](https://img.shields.io/github/stars/dataease/dataease?style=social&color=white)](https://github.com/dataease/dataease/stargazers)  
+- **[DataEase](https://github.com/dataease/dataease)** [![GitHub_Stars](https://img.shields.io/github/stars/dataease/dataease?style=social&color=white)](https://github.com/dataease/dataease/stargazers)  
   Open-source drag-and-drop business intelligence and rapid dashboard authoring platform across relational and OLAP sources.
 
-- **[Cube](https://github.com/cube-js/cube)** [![GitHub stars](https://img.shields.io/github/stars/cube-js/cube?style=social&color=white)](https://github.com/cube-js/cube/stargazers)  
+- **[Cube](https://github.com/cube-js/cube)** [![GitHub_Stars](https://img.shields.io/github/stars/cube-js/cube?style=social&color=white)](https://github.com/cube-js/cube/stargazers)  
   Open-source semantic layer and headless BI engine providing caching, access control, and unified GraphQL/REST/SQL APIs for custom frontend dashboards.
 
-- **[Tremor](https://github.com/tremorlabs/tremor)** [![GitHub stars](https://img.shields.io/github/stars/tremorlabs/tremor?style=social&color=white)](https://github.com/tremorlabs/tremor/stargazers)  
+- **[Tremor](https://github.com/tremorlabs/tremor)** [![GitHub_Stars](https://img.shields.io/github/stars/tremorlabs/tremor?style=social&color=white)](https://github.com/tremorlabs/tremor/stargazers)  
   Open-source React components built specifically for crafting modern analytics dashboards, KPI cards, and interactive charts.
 
-- **[Perspective (FINOS)](https://github.com/finos/perspective)** [![GitHub stars](https://img.shields.io/github/stars/finos/perspective?style=social&color=white)](https://github.com/finos/perspective/stargazers)  
+- **[Perspective (FINOS)](https://github.com/finos/perspective)** [![GitHub_Stars](https://img.shields.io/github/stars/finos/perspective?style=social&color=white)](https://github.com/finos/perspective/stargazers)  
   High-performance open-source streaming data visualization and analytics engine built in C++/WebAssembly for real-time financial and operational grids/charts.
 
-- **[Apache Zeppelin](https://github.com/apache/zeppelin)** [![GitHub stars](https://img.shields.io/github/stars/apache/zeppelin?style=social&color=white)](https://github.com/apache/zeppelin/stargazers)  
+- **[Apache Zeppelin](https://github.com/apache/zeppelin)** [![GitHub_Stars](https://img.shields.io/github/stars/apache/zeppelin?style=social&color=white)](https://github.com/apache/zeppelin/stargazers)  
   Open-source web-based notebook and interactive data analytics platform supporting SQL, Spark, and Python visualizations for collaborative reporting.
 
-- **[Panel (HoloViz)](https://github.com/holoviz/panel)** [![GitHub stars](https://img.shields.io/github/stars/holoviz/panel?style=social&color=white)](https://github.com/holoviz/panel/stargazers)  
+- **[Panel (HoloViz)](https://github.com/holoviz/panel)** [![GitHub_Stars](https://img.shields.io/github/stars/holoviz/panel?style=social&color=white)](https://github.com/holoviz/panel/stargazers)  
   Open-source Python dashboarding and web app framework supporting every major plotting library (Bokeh, Plotly, Matplotlib, Altair) for complex analytical workflows.
 
-- **[Evidence](https://github.com/evidence-dev/evidence)** [![GitHub stars](https://img.shields.io/github/stars/evidence-dev/evidence?style=social&color=white)](https://github.com/evidence-dev/evidence/stargazers)  
+- **[Evidence](https://github.com/evidence-dev/evidence)** [![GitHub_Stars](https://img.shields.io/github/stars/evidence-dev/evidence?style=social&color=white)](https://github.com/evidence-dev/evidence/stargazers)  
   Open-source BI-as-code framework that lets analysts build fast, publication-quality, interactive data dashboards using only SQL and Markdown.
 
-- **[Lightdash](https://github.com/lightdash/lightdash)** [![GitHub stars](https://img.shields.io/github/stars/lightdash/lightdash?style=social&color=white)](https://github.com/lightdash/lightdash/stargazers)  
+- **[Lightdash](https://github.com/lightdash/lightdash)** [![GitHub_Stars](https://img.shields.io/github/stars/lightdash/lightdash?style=social&color=white)](https://github.com/lightdash/lightdash/stargazers)  
   Open-source BI platform built natively for dbt projects, automatically turning dbt models and metrics into governed, self-service dashboards.
 
-- **[Observable Framework](https://github.com/observablehq/framework)** [![GitHub stars](https://img.shields.io/github/stars/observablehq/framework?style=social&color=white)](https://github.com/observablehq/framework/stargazers)  
+- **[Observable Framework](https://github.com/observablehq/framework)** [![GitHub_Stars](https://img.shields.io/github/stars/observablehq/framework?style=social&color=white)](https://github.com/observablehq/framework/stargazers)  
   Open-source static-site generator for data apps and dashboards combining reactive JavaScript, SQL, DuckDB, and Markdown with instant page loads.
 
-- **[Rill Data](https://github.com/rilldata/rill)** [![GitHub stars](https://img.shields.io/github/stars/rilldata/rill?style=social&color=white)](https://github.com/rilldata/rill/stargazers)  
+- **[Rill Data](https://github.com/rilldata/rill)** [![GitHub_Stars](https://img.shields.io/github/stars/rilldata/rill?style=social&color=white)](https://github.com/rilldata/rill/stargazers)  
   Developer-centric open-source BI tool powered by DuckDB and ClickHouse that transforms data models into sub-second, interactive operational dashboards.
 
-- **[Vizro (McKinsey)](https://github.com/mckinsey/vizro)** [![GitHub stars](https://img.shields.io/github/stars/mckinsey/vizro?style=social&color=white)](https://github.com/mckinsey/vizro/stargazers)  
+- **[Vizro (McKinsey)](https://github.com/mckinsey/vizro)** [![GitHub_Stars](https://img.shields.io/github/stars/mckinsey/vizro?style=social&color=white)](https://github.com/mckinsey/vizro/stargazers)  
   Low-code Python toolkit built on Plotly and Dash for rapidly assembling modular, high-design data visualization dashboards.
 
-- **[Malloy](https://github.com/malloydata/malloy)** [![GitHub stars](https://img.shields.io/github/stars/malloydata/malloy?style=social&color=white)](https://github.com/malloydata/malloy/stargazers)  
+- **[Malloy](https://github.com/malloydata/malloy)** [![GitHub_Stars](https://img.shields.io/github/stars/malloydata/malloy?style=social&color=white)](https://github.com/malloydata/malloy/stargazers)  
   Experimental open-source semantic modeling and query language designed to simplify complex analytical queries and embedded dashboarding.
 
-- **[RAWGraphs](https://github.com/rawgraphs/rawgraphs-app)** [![GitHub stars](https://img.shields.io/github/stars/rawgraphs/rawgraphs-app?style=social&color=white)](https://github.com/rawgraphs/rawgraphs-app/stargazers)  
+- **[RAWGraphs](https://github.com/rawgraphs/rawgraphs-app)** [![GitHub_Stars](https://img.shields.io/github/stars/rawgraphs/rawgraphs-app?style=social&color=white)](https://github.com/rawgraphs/rawgraphs-app/stargazers)  
   Open-source web-based data visualization framework bridging spreadsheets and vector graphics editors for custom, non-standard analytical charts.
 
-- **[Grafana Perses](https://github.com/perses/perses)** [![GitHub stars](https://img.shields.io/github/stars/perses/perses?style=social&color=white)](https://github.com/perses/perses/stargazers)  
+- **[Grafana Perses](https://github.com/perses/perses)** [![GitHub_Stars](https://img.shields.io/github/stars/perses/perses?style=social&color=white)](https://github.com/perses/perses/stargazers)  
   CNCF open-source, GitOps-friendly dashboard-as-code specifications and embeddable visualization components.
 
 
